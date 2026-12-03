@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and keep the upstream attributions listed in NOTICE.md."
+type: dataset
+title: "Singapore historic coastlines 2003–2025 (annual land masks from Landsat & Sentinel-2)"
+version: 1.0.0
+date-released: 2026-12-03
+authors:
+  - alias: kush0511
+repository-code: "https://github.com/kush0511/singapore-historic-coastlines"
+url: "https://github.com/kush0511/singapore-historic-coastlines"
+license: CC-BY-4.0
+abstract: >-
+  One land polygon per year for Singapore, 2003–2025, showing the physical
+  coastline at about 31 December of each year. Built from Landsat 5/7/8/9
+  Collection 2 Level-2 and Sentinel-2 L2A water-frequency composites (accessed
+  through the Microsoft Planetary Computer), with stable coasts taken from the
+  SLA National Map coastal outline (2026). Includes reclamation patches with the
+  first year each became land, yearly fill outside the registered coastline,
+  inland-water layers, EPSG:4326 and SVY21 (EPSG:3414) copies, and a comparison
+  with SLA's official land-area series.
+keywords:
+  - Singapore
+  - coastline
+  - shoreline
+  - land reclamation
+  - land area
+  - GeoJSON
+  - remote sensing
+  - Landsat
+  - Sentinel-2
+  - time series
+  - open data
+references:
+  - type: data
+    title: "Landsat Collection 2 Level-2 Science Products"
+    authors:
+      - name: "U.S. Geological Survey"
+  - type: data
+    title: "Copernicus Sentinel-2 Level-2A"
+    authors:
+      - name: "European Space Agency / Copernicus"
+  - type: data
+    title: "National Map Polygon"
+    authors:
+      - name: "Singapore Land Authority"
+    url: "https://data.gov.sg/datasets/d_29f066d67df3eae91df8a42f443863c8/view"
+    license-url: "https://data.gov.sg/open-data-licence"

@@ -1,0 +1,1343 @@
+{
+  "profile": "data-package",
+  "name": "singapore-historic-coastlines",
+  "id": "https://github.com/kush0511/singapore-historic-coastlines",
+  "title": "Singapore historic coastlines 2003-2025 (annual land masks from Landsat & Sentinel-2)",
+  "description": "One land polygon per year for Singapore, 2003-2025, showing the physical coastline at about 31 December. Built from Landsat 5/7/8/9 and Sentinel-2 water-frequency composites, hybridised with the SLA 2026 coastline for stable coasts. Includes reclamation patches with first year as land, yearly unregistered fill, inland water layers and an area comparison with SLA's official land-area series.",
+  "version": "1.0.0",
+  "homepage": "https://github.com/kush0511/singapore-historic-coastlines",
+  "keywords": [
+    "Singapore",
+    "coastline",
+    "shoreline",
+    "land reclamation",
+    "land area",
+    "GeoJSON",
+    "Landsat",
+    "Sentinel-2",
+    "remote sensing",
+    "time series",
+    "SVY21"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "kush0511",
+      "path": "https://github.com/kush0511",
+      "role": "author"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Landsat Collection 2 Level-2 (USGS), via Microsoft Planetary Computer landsat-c2-l2",
+      "path": "https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2"
+    },
+    {
+      "title": "Sentinel-2 L2A (Copernicus), via Microsoft Planetary Computer sentinel-2-l2a",
+      "path": "https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a"
+    },
+    {
+      "title": "SLA National Map Polygon (data.gov.sg)",
+      "path": "https://data.gov.sg/datasets/d_29f066d67df3eae91df8a42f443863c8/view"
+    },
+    {
+      "title": "Total Land Area of Singapore (SLA, data.gov.sg)",
+      "path": "https://data.gov.sg/datasets/d_f74e5ee9575e98ba439bee67e8f9b097/view"
+    },
+    {
+      "title": "Land Area (As At December), Annual (SingStat, data.gov.sg)",
+      "path": "https://data.gov.sg/datasets/d_0b2c034da121ef8efc71949af1694b4d/view"
+    },
+    {
+      "title": "Land Area (As At June), Annual (SingStat, data.gov.sg)",
+      "path": "https://data.gov.sg/datasets/d_d5472d7368d6547892138f779872bbff/view"
+    }
+  ],
+  "created": "2026-12-03T00:00:00Z",
+  "resources": [
+    {
+      "name": "land-2003",
+      "path": "data/geojson/land_2003.geojson",
+      "bytes": 193323,
+      "hash": "sha256:d176b8074c48d10e7d42ccf7b91adb5d72bc48517afd3445384c439bce3060bb",
+      "title": "Singapore land, 2003 (EPSG:4326)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2003 (composite Jul 2003-Jun 2004). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "land-2004",
+      "path": "data/geojson/land_2004.geojson",
+      "bytes": 197290,
+      "hash": "sha256:cdd2f484ed7096e1c20127c347a70dacda66c40de0f11aab9288a139b690d53f",
+      "title": "Singapore land, 2004 (EPSG:4326)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2004 (composite Jul 2004-Jun 2005). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "land-2005",
+      "path": "data/geojson/land_2005.geojson",
+      "bytes": 198265,
+      "hash": "sha256:6366b884fad5c921c7a750b878a5e944689e55a2d213f6404f82cbe450f16ce7",
+      "title": "Singapore land, 2005 (EPSG:4326)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2005 (composite Jul 2005-Jun 2006). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "land-2006",
+      "path": "data/geojson/land_2006.geojson",
+      "bytes": 198835,
+      "hash": "sha256:9ae1d580fedffc935af98313e6f0b4f93093b9244c1a41b05bdf1f35a8f63ca2",
+      "title": "Singapore land, 2006 (EPSG:4326)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2006 (composite Jul 2006-Jun 2007). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "land-2007",
+      "path": "data/geojson/land_2007.geojson",
+      "bytes": 196461,
+      "hash": "sha256:5a423605bd5ae56e93af1ecc16a6b56faabb699a3c62045c8a56a0c3961055d4",
+      "title": "Singapore land, 2007 (EPSG:4326)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2007 (composite Jul 2007-Jun 2008). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "land-2008",
+      "path": "data/geojson/land_2008.geojson",
+      "bytes": 190625,
+      "hash": "sha256:821d05cf13afd1727e632d716ee38e2efb81849ae0bf53f63a1d08ed7e5eedd8",
+      "title": "Singapore land, 2008 (EPSG:4326)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2008 (composite Jul 2008-Jun 2009). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "land-2009",
+      "path": "data/geojson/land_2009.geojson",
+      "bytes": 189640,
+      "hash": "sha256:a5c736ceba4cd191b4a574f99e21eb11f4cfead4a1f4e9546c365ecd397e022e",
+      "title": "Singapore land, 2009 (EPSG:4326)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2009 (composite Jul 2009-Jun 2010). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "land-2010",
+      "path": "data/geojson/land_2010.geojson",
+      "bytes": 191258,
+      "hash": "sha256:6db5f682e41eaa37e4275da7e6c3c08a698037dc54f3b2a37fda7f84f9e306a8",
+      "title": "Singapore land, 2010 (EPSG:4326)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2010 (composite Jul 2010-Jun 2011). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "land-2011",
+      "path": "data/geojson/land_2011.geojson",
+      "bytes": 188991,
+      "hash": "sha256:9587689e77a0bef0a7884db8f7497e05f9366089bfd1a91d31f670787075c904",
+      "title": "Singapore land, 2011 (EPSG:4326)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2011 (composite Jul 2011-Jun 2012). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "land-2012",
+      "path": "data/geojson/land_2012.geojson",
+      "bytes": 190517,
+      "hash": "sha256:d29ff267567674d42781164653efccc6f06a7893c4b056abcdae7efcdd10f1ed",
+      "title": "Singapore land, 2012 (EPSG:4326)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2012 (composite Jul 2012-Jun 2013). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "land-2013",
+      "path": "data/geojson/land_2013.geojson",
+      "bytes": 191138,
+      "hash": "sha256:c5510fba1f297dfae46000968c745512d345b811791499c9ab95378f5f0343a8",
+      "title": "Singapore land, 2013 (EPSG:4326)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2013 (composite Jul 2013-Jun 2014). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "land-2014",
+      "path": "data/geojson/land_2014.geojson",
+      "bytes": 188192,
+      "hash": "sha256:7484c4f1d7abd0b229e812be47eba05f4475843eed85a3b1ddf1ac247a568140",
+      "title": "Singapore land, 2014 (EPSG:4326)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2014 (composite Jul 2014-Jun 2015). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "land-2015",
+      "path": "data/geojson/land_2015.geojson",
+      "bytes": 180190,
+      "hash": "sha256:24a45d4b1db03ae96793047a6faa465e9dd28ab4ecec9c5eda3baeb174848de6",
+      "title": "Singapore land, 2015 (EPSG:4326)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2015 (composite Jul 2015-Jun 2016). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "land-2016",
+      "path": "data/geojson/land_2016.geojson",
+      "bytes": 183064,
+      "hash": "sha256:7268d00d037c5d1a0d80cccff9310a0a97023d624cdffaa4e21c0dabe057fd9d",
+      "title": "Singapore land, 2016 (EPSG:4326)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2016 (composite Jul 2016-Jun 2017). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "land-2017",
+      "path": "data/geojson/land_2017.geojson",
+      "bytes": 187444,
+      "hash": "sha256:83e18be60bb9f8c57ca7451943390f51d2670d9000b433ae4682bd791e29d58f",
+      "title": "Singapore land, 2017 (EPSG:4326)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2017 (composite Jul 2017-Jun 2018). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "land-2018",
+      "path": "data/geojson/land_2018.geojson",
+      "bytes": 182499,
+      "hash": "sha256:b4cea863be820fa0b2b8adde865d4895e125dda114c361a1f579f6df8fa98d79",
+      "title": "Singapore land, 2018 (EPSG:4326)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2018 (composite Jul 2018-Jun 2019). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "land-2019",
+      "path": "data/geojson/land_2019.geojson",
+      "bytes": 186017,
+      "hash": "sha256:054f42d9459d88dce6695211189a71b32a2885b815690c734f50dc8176d1a4ce",
+      "title": "Singapore land, 2019 (EPSG:4326)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2019 (composite Jul 2019-Jun 2020). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "land-2020",
+      "path": "data/geojson/land_2020.geojson",
+      "bytes": 179130,
+      "hash": "sha256:c679c2728c1cbf4beac00ed7ee901b191cd3c3e6e6b326c2e2af42114ac00228",
+      "title": "Singapore land, 2020 (EPSG:4326)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2020 (composite Jul 2020-Jun 2021). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "land-2021",
+      "path": "data/geojson/land_2021.geojson",
+      "bytes": 174488,
+      "hash": "sha256:0e28b91fa6bb51120935b09bdcf6e11c5353dc6ee49cd19c98b5bb60a73392fd",
+      "title": "Singapore land, 2021 (EPSG:4326)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2021 (composite Jul 2021-Jun 2022). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "land-2022",
+      "path": "data/geojson/land_2022.geojson",
+      "bytes": 172075,
+      "hash": "sha256:3de97ab3b51e52154a53a2fb4a0b9eacd28521b2083712494065383d631516ec",
+      "title": "Singapore land, 2022 (EPSG:4326)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2022 (composite Jul 2022-Jun 2023). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "land-2023",
+      "path": "data/geojson/land_2023.geojson",
+      "bytes": 171983,
+      "hash": "sha256:475c6ec7576c24e0773de52fd24a8e2504c82feaa828210a8551a11d25315c96",
+      "title": "Singapore land, 2023 (EPSG:4326)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2023 (composite Jul 2023-Jun 2024). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "land-2024",
+      "path": "data/geojson/land_2024.geojson",
+      "bytes": 170873,
+      "hash": "sha256:b9aee5e822551b7ffb87b99173b3cdbbb88d2f87f3060830eadfcbaa37ac9ad4",
+      "title": "Singapore land, 2024 (EPSG:4326)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2024 (composite Jul 2024-Jun 2025). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "land-2025",
+      "path": "data/geojson/land_2025.geojson",
+      "bytes": 174467,
+      "hash": "sha256:58a55aebc7fd51719456ed8e68ed7eb1c125271b7b801f5dc2c6e3e8e63ea96e",
+      "title": "Singapore land, 2025 (EPSG:4326)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2025 (composite Jul 2025-Jun 2026). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "inland-water-2003",
+      "path": "data/geojson/inland_water_2003.geojson",
+      "bytes": 165688,
+      "hash": "sha256:93f639a7c5d6b2c79016bebd71a4f8f7e93e1fc30b5471ab3b58190f31289f5a",
+      "title": "Inland water drawn on the land, 2003 (EPSG:4326)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2003; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "inland-water-2004",
+      "path": "data/geojson/inland_water_2004.geojson",
+      "bytes": 163173,
+      "hash": "sha256:5580c4cb13269c0b5a8871c8d2d15cacc2bcfb4bc415df6899670d6d65dbf96d",
+      "title": "Inland water drawn on the land, 2004 (EPSG:4326)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2004; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "inland-water-2005",
+      "path": "data/geojson/inland_water_2005.geojson",
+      "bytes": 164775,
+      "hash": "sha256:27efd560acd75ceae96c7920fe22c88b86cd7da0d068e31d6719a62c55b6aa61",
+      "title": "Inland water drawn on the land, 2005 (EPSG:4326)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2005; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "inland-water-2006",
+      "path": "data/geojson/inland_water_2006.geojson",
+      "bytes": 167338,
+      "hash": "sha256:ec22056770a25d5a61d9ae54e39edf5724d3754cf16dc20b76a294c36c0fc286",
+      "title": "Inland water drawn on the land, 2006 (EPSG:4326)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2006; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "inland-water-2007",
+      "path": "data/geojson/inland_water_2007.geojson",
+      "bytes": 166748,
+      "hash": "sha256:b56134661464b07db27e01633c0864ba3d25ab74990c4526363ec41543b22fc9",
+      "title": "Inland water drawn on the land, 2007 (EPSG:4326)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2007; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "inland-water-2008",
+      "path": "data/geojson/inland_water_2008.geojson",
+      "bytes": 171625,
+      "hash": "sha256:1add677476a25b02bc2e0ecdb04621d117c151766fede189b33159e67e0ca788",
+      "title": "Inland water drawn on the land, 2008 (EPSG:4326)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2008; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "inland-water-2009",
+      "path": "data/geojson/inland_water_2009.geojson",
+      "bytes": 171806,
+      "hash": "sha256:5f52f1724d4892ae2d8091a7ec5229c778f0094f6b9a2c0146dba230155aa19d",
+      "title": "Inland water drawn on the land, 2009 (EPSG:4326)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2009; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "inland-water-2010",
+      "path": "data/geojson/inland_water_2010.geojson",
+      "bytes": 170689,
+      "hash": "sha256:2c4086670e52d5f11cd80a6a18df8ec420d47a35ed3abaa8af09b198efc49174",
+      "title": "Inland water drawn on the land, 2010 (EPSG:4326)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2010; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "inland-water-2011",
+      "path": "data/geojson/inland_water_2011.geojson",
+      "bytes": 176843,
+      "hash": "sha256:a030c7589c07a09a531da093bb7a711390143c13313e41f92d3d17af04bcea08",
+      "title": "Inland water drawn on the land, 2011 (EPSG:4326)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2011; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "inland-water-2012",
+      "path": "data/geojson/inland_water_2012.geojson",
+      "bytes": 167236,
+      "hash": "sha256:050d267d95b7618c2eabe18cd5cfde003b34378b79664aab3ab269a4304899ec",
+      "title": "Inland water drawn on the land, 2012 (EPSG:4326)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2012; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "inland-water-2013",
+      "path": "data/geojson/inland_water_2013.geojson",
+      "bytes": 158896,
+      "hash": "sha256:834193ecdb61ae49c12ea062e80071533fd1ad8733090862afe6b54f30e7b53a",
+      "title": "Inland water drawn on the land, 2013 (EPSG:4326)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2013; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "inland-water-2014",
+      "path": "data/geojson/inland_water_2014.geojson",
+      "bytes": 155511,
+      "hash": "sha256:48ebcaf9133b949a46789dfd73f51e9db25be072d1644ca1a1c5cee689e80106",
+      "title": "Inland water drawn on the land, 2014 (EPSG:4326)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2014; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "inland-water-2015",
+      "path": "data/geojson/inland_water_2015.geojson",
+      "bytes": 164819,
+      "hash": "sha256:52d85393e10197586f76dea222be213c8390b688b00bd8bed4dc9ac61605fa14",
+      "title": "Inland water drawn on the land, 2015 (EPSG:4326)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2015; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "inland-water-2016",
+      "path": "data/geojson/inland_water_2016.geojson",
+      "bytes": 165501,
+      "hash": "sha256:fa5f140c239e61f82dfa08bc5ab1e4eecd526a51eba03594fa2ea17368ed778b",
+      "title": "Inland water drawn on the land, 2016 (EPSG:4326)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2016; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "inland-water-2017",
+      "path": "data/geojson/inland_water_2017.geojson",
+      "bytes": 173483,
+      "hash": "sha256:2084d256f931a7255e714e7c526fe19e3105ce214817b747abdeaa8086b26e53",
+      "title": "Inland water drawn on the land, 2017 (EPSG:4326)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2017; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "inland-water-2018",
+      "path": "data/geojson/inland_water_2018.geojson",
+      "bytes": 181578,
+      "hash": "sha256:8dfda0127a172dadd2ceb5371c4d2af761c34866f811a1ac1bf8aabd2de3ff57",
+      "title": "Inland water drawn on the land, 2018 (EPSG:4326)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2018; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "inland-water-2019",
+      "path": "data/geojson/inland_water_2019.geojson",
+      "bytes": 177053,
+      "hash": "sha256:533c3da7b7d3aa1e850d3c0253908e2e353e7756c1efa454e40f049201beaf3c",
+      "title": "Inland water drawn on the land, 2019 (EPSG:4326)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2019; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "inland-water-2020",
+      "path": "data/geojson/inland_water_2020.geojson",
+      "bytes": 183742,
+      "hash": "sha256:070185cb2ec0720d19417ab663dde847bd7736a53cde7e25f364b53b52bcefbb",
+      "title": "Inland water drawn on the land, 2020 (EPSG:4326)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2020; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "inland-water-2021",
+      "path": "data/geojson/inland_water_2021.geojson",
+      "bytes": 195711,
+      "hash": "sha256:1954a3f7235e66da51fffe855cd16370bd32a42330014e1ba1a0a9f03f5d2a7a",
+      "title": "Inland water drawn on the land, 2021 (EPSG:4326)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2021; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "inland-water-2022",
+      "path": "data/geojson/inland_water_2022.geojson",
+      "bytes": 187887,
+      "hash": "sha256:c92022d07882158ab335fba7b31a494fd88125bcc118e3bea55e1f8386fc8912",
+      "title": "Inland water drawn on the land, 2022 (EPSG:4326)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2022; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "inland-water-2023",
+      "path": "data/geojson/inland_water_2023.geojson",
+      "bytes": 174284,
+      "hash": "sha256:da3470d8edc6a56bd60d1119e30ecbe52581faff20f33f693cb65fd32b19d570",
+      "title": "Inland water drawn on the land, 2023 (EPSG:4326)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2023; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "inland-water-2024",
+      "path": "data/geojson/inland_water_2024.geojson",
+      "bytes": 166497,
+      "hash": "sha256:702e84ea8da8ed5d50d8d2cca806677cf6ae09556eb59ef6c1f3146914e34a5e",
+      "title": "Inland water drawn on the land, 2024 (EPSG:4326)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2024; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "inland-water-2025",
+      "path": "data/geojson/inland_water_2025.geojson",
+      "bytes": 182134,
+      "hash": "sha256:e91fb09e9dc34ab575b7c15452cea4cb11663df64c8894b0a01227cc098c2aa6",
+      "title": "Inland water drawn on the land, 2025 (EPSG:4326)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2025; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "reclamation-patches",
+      "path": "data/geojson/reclamation_patches.geojson",
+      "bytes": 446529,
+      "hash": "sha256:85c62b5383a975b4ed594c88dd0eca1304ab645fb26e27cefcbd9a2fee27981f",
+      "title": "Reclamation patches with first year as land (EPSG:4326)",
+      "description": "gain: land that appears and stays land through 2025; loss: land in 2003 that is water by 2025. Patches under 0.3 ha dropped. Properties: change ('gain' or 'loss'), first_year (int), last_water_year (gain only; float because of nulls), last_land_year (loss only), area_ha (float), in_sla_2026 (share of the patch inside the SLA 2026 coastline, 0-1).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "unregistered-fill",
+      "path": "data/geojson/unregistered_fill.geojson",
+      "bytes": 323820,
+      "hash": "sha256:ff0c8301e2b97cabcd605d9f40409ff3262f74d0914d06c5afd448c046bc198a",
+      "title": "Physical land outside the SLA 2026 coastline, per year (EPSG:4326)",
+      "description": "Fill not yet surveyed/registered or under construction (mostly Tekong south and Tuas port). One feature per year. Properties: year (int), kind (str), area_km2 (float, raster pixel area).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326"
+    },
+    {
+      "name": "land-2003-svy21",
+      "path": "data/svy21/land_2003_3414.geojson",
+      "bytes": 177325,
+      "hash": "sha256:aa1942d10b70065b87fcd727010f0ed09b9db5c99564c0c668f5609009e9586c",
+      "title": "Singapore land, 2003 (EPSG:3414)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2003 (composite Jul 2003-Jun 2004). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "land-2004-svy21",
+      "path": "data/svy21/land_2004_3414.geojson",
+      "bytes": 180946,
+      "hash": "sha256:2d2cd1051a97f5ecd51709692312f6fb37360d44ff88ae919052a061632fdda9",
+      "title": "Singapore land, 2004 (EPSG:3414)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2004 (composite Jul 2004-Jun 2005). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "land-2005-svy21",
+      "path": "data/svy21/land_2005_3414.geojson",
+      "bytes": 181889,
+      "hash": "sha256:80aa4ed85cc1a032ad4b84ae0fe7b25a4d4067f178599929e0fdf8e9b12a5300",
+      "title": "Singapore land, 2005 (EPSG:3414)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2005 (composite Jul 2005-Jun 2006). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "land-2006-svy21",
+      "path": "data/svy21/land_2006_3414.geojson",
+      "bytes": 182416,
+      "hash": "sha256:d598015ec4db7455a84906e13708057f065fb9f9bf9fccd5d34a30d9416d153b",
+      "title": "Singapore land, 2006 (EPSG:3414)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2006 (composite Jul 2006-Jun 2007). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "land-2007-svy21",
+      "path": "data/svy21/land_2007_3414.geojson",
+      "bytes": 180151,
+      "hash": "sha256:e1ebc746ec1e26ac31d2b8dc655811fe8381d980563e8101841a5613dadc1280",
+      "title": "Singapore land, 2007 (EPSG:3414)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2007 (composite Jul 2007-Jun 2008). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "land-2008-svy21",
+      "path": "data/svy21/land_2008_3414.geojson",
+      "bytes": 174860,
+      "hash": "sha256:e57bd68b1119e9f4d62daecb0dda2777707533a347a5a73c80989cb309001144",
+      "title": "Singapore land, 2008 (EPSG:3414)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2008 (composite Jul 2008-Jun 2009). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "land-2009-svy21",
+      "path": "data/svy21/land_2009_3414.geojson",
+      "bytes": 173979,
+      "hash": "sha256:508ccaaa59e9dc7b0c367b62811d013f7ba6886b097eb701fa41e01323d9c6f2",
+      "title": "Singapore land, 2009 (EPSG:3414)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2009 (composite Jul 2009-Jun 2010). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "land-2010-svy21",
+      "path": "data/svy21/land_2010_3414.geojson",
+      "bytes": 175446,
+      "hash": "sha256:d845f3d884905263fd0e0a5f0f58de6b66380df1497b159f33646b60a4a3249b",
+      "title": "Singapore land, 2010 (EPSG:3414)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2010 (composite Jul 2010-Jun 2011). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "land-2011-svy21",
+      "path": "data/svy21/land_2011_3414.geojson",
+      "bytes": 173381,
+      "hash": "sha256:aa22447ac85b5df0f641224ee821263ed2ecb4558e5c447ca08fdc61ac68784e",
+      "title": "Singapore land, 2011 (EPSG:3414)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2011 (composite Jul 2011-Jun 2012). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "land-2012-svy21",
+      "path": "data/svy21/land_2012_3414.geojson",
+      "bytes": 174719,
+      "hash": "sha256:ae06775baa567087d0d0f33dad6654021f35fa96a292766e5c9a3d04d7c2fa69",
+      "title": "Singapore land, 2012 (EPSG:3414)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2012 (composite Jul 2012-Jun 2013). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "land-2013-svy21",
+      "path": "data/svy21/land_2013_3414.geojson",
+      "bytes": 175240,
+      "hash": "sha256:19bd73363143c95713ff49402349567706a1eadb43552abd4036a93768963e74",
+      "title": "Singapore land, 2013 (EPSG:3414)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2013 (composite Jul 2013-Jun 2014). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "land-2014-svy21",
+      "path": "data/svy21/land_2014_3414.geojson",
+      "bytes": 172509,
+      "hash": "sha256:ec70a15831f0e8eb09bfbbfeafc6aa6508f30cb65f707d342dfd034ebf80ae79",
+      "title": "Singapore land, 2014 (EPSG:3414)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2014 (composite Jul 2014-Jun 2015). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "land-2015-svy21",
+      "path": "data/svy21/land_2015_3414.geojson",
+      "bytes": 165325,
+      "hash": "sha256:8d4a09830e93f400761242151de52e2bcaea0f61929df3e3151148a0c3006988",
+      "title": "Singapore land, 2015 (EPSG:3414)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2015 (composite Jul 2015-Jun 2016). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "land-2016-svy21",
+      "path": "data/svy21/land_2016_3414.geojson",
+      "bytes": 168070,
+      "hash": "sha256:2ea80f0983b76aa1d10c2cedcf0eb6e145859c2aae72f9ac55eb9d85c8fcb333",
+      "title": "Singapore land, 2016 (EPSG:3414)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2016 (composite Jul 2016-Jun 2017). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "land-2017-svy21",
+      "path": "data/svy21/land_2017_3414.geojson",
+      "bytes": 172096,
+      "hash": "sha256:836354e5d1c600d28e63eb794a1ca5c3fd6615357cafced73f3f15785b864f64",
+      "title": "Singapore land, 2017 (EPSG:3414)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2017 (composite Jul 2017-Jun 2018). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "land-2018-svy21",
+      "path": "data/svy21/land_2018_3414.geojson",
+      "bytes": 167550,
+      "hash": "sha256:69ddc5d45ced512b47419ae55d1609ecf0899de2d14cbf06c349eb7ad064257f",
+      "title": "Singapore land, 2018 (EPSG:3414)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2018 (composite Jul 2018-Jun 2019). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "land-2019-svy21",
+      "path": "data/svy21/land_2019_3414.geojson",
+      "bytes": 170726,
+      "hash": "sha256:bf2b77952299a2047c26028b149cb151ec88bb292079960c7e2d68e73ce60541",
+      "title": "Singapore land, 2019 (EPSG:3414)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2019 (composite Jul 2019-Jun 2020). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "land-2020-svy21",
+      "path": "data/svy21/land_2020_3414.geojson",
+      "bytes": 164420,
+      "hash": "sha256:3e063ef6966872be59e6e0e3a5fb765a82ae2e93892a46c07df0f808f87b5d20",
+      "title": "Singapore land, 2020 (EPSG:3414)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2020 (composite Jul 2020-Jun 2021). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "land-2021-svy21",
+      "path": "data/svy21/land_2021_3414.geojson",
+      "bytes": 160250,
+      "hash": "sha256:251d8559b4e5851620121764c899a615113b57bf99e899b28fd28176a7bb9ab8",
+      "title": "Singapore land, 2021 (EPSG:3414)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2021 (composite Jul 2021-Jun 2022). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "land-2022-svy21",
+      "path": "data/svy21/land_2022_3414.geojson",
+      "bytes": 157971,
+      "hash": "sha256:11d65b40e31b22eae15f43130fd6095cd4e9cada2dc898f05e99a20f9c74966f",
+      "title": "Singapore land, 2022 (EPSG:3414)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2022 (composite Jul 2022-Jun 2023). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "land-2023-svy21",
+      "path": "data/svy21/land_2023_3414.geojson",
+      "bytes": 157889,
+      "hash": "sha256:fba17730c790bb5332f5d810268dbd6c34b5064b04804f974422a20f87d98492",
+      "title": "Singapore land, 2023 (EPSG:3414)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2023 (composite Jul 2023-Jun 2024). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "land-2024-svy21",
+      "path": "data/svy21/land_2024_3414.geojson",
+      "bytes": 156879,
+      "hash": "sha256:b6532c747d37a17807356c25ac1e91ab9a6804d57063f9b6757a773fa0265146",
+      "title": "Singapore land, 2024 (EPSG:3414)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2024 (composite Jul 2024-Jun 2025). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "land-2025-svy21",
+      "path": "data/svy21/land_2025_3414.geojson",
+      "bytes": 160223,
+      "hash": "sha256:fd32778e11d42b69e70cf030c7e6c87279e6732f591d7a48bab3cd77d6739a83",
+      "title": "Singapore land, 2025 (EPSG:3414)",
+      "description": "Dissolved land MultiPolygon at about 31 December 2025 (composite Jul 2025-Jun 2026). Enclosed water bodies count as land. Properties: year (int), as_at (str), area_km2 (float, area in SVY21), source (str). Stable coastlines are taken from SLA's National Map coastal outline; reuse also requires the SLA notice (Singapore Open Data Licence v1.0). See NOTICE.md.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "inland-water-2003-svy21",
+      "path": "data/svy21/inland_water_2003_3414.geojson",
+      "bytes": 152539,
+      "hash": "sha256:a55d69d419614797350f1f7f3c54e4f4216d1ab1be68d0030ac5fc40a880881a",
+      "title": "Inland water drawn on the land, 2003 (EPSG:3414)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2003; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "inland-water-2004-svy21",
+      "path": "data/svy21/inland_water_2004_3414.geojson",
+      "bytes": 150140,
+      "hash": "sha256:7222fdeea0f679e098a547feaf5c39fd57001a64824eee8c1cde25d7389f479b",
+      "title": "Inland water drawn on the land, 2004 (EPSG:3414)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2004; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "inland-water-2005-svy21",
+      "path": "data/svy21/inland_water_2005_3414.geojson",
+      "bytes": 151720,
+      "hash": "sha256:543b5917109343c379b737d3645ea22f9d52dff00b049ac84185f887927325f2",
+      "title": "Inland water drawn on the land, 2005 (EPSG:3414)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2005; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "inland-water-2006-svy21",
+      "path": "data/svy21/inland_water_2006_3414.geojson",
+      "bytes": 154038,
+      "hash": "sha256:341a59daa0668ed2820335e73dc24f512ed53fb580146a7974575de97490491d",
+      "title": "Inland water drawn on the land, 2006 (EPSG:3414)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2006; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "inland-water-2007-svy21",
+      "path": "data/svy21/inland_water_2007_3414.geojson",
+      "bytes": 153498,
+      "hash": "sha256:55c49775b0a29598d21ee03fe6f4a7a4fcdfd8f6f113354b6d40d3e3a2371f64",
+      "title": "Inland water drawn on the land, 2007 (EPSG:3414)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2007; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "inland-water-2008-svy21",
+      "path": "data/svy21/inland_water_2008_3414.geojson",
+      "bytes": 158044,
+      "hash": "sha256:a47dc03a6e534504c6c3faa801a1db72f8d9de5a07be48c089ec63821a84cc35",
+      "title": "Inland water drawn on the land, 2008 (EPSG:3414)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2008; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "inland-water-2009-svy21",
+      "path": "data/svy21/inland_water_2009_3414.geojson",
+      "bytes": 158225,
+      "hash": "sha256:0a2b83c57410989f86501d161d194285d2c9fa1172c70acbac006230afa360e0",
+      "title": "Inland water drawn on the land, 2009 (EPSG:3414)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2009; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "inland-water-2010-svy21",
+      "path": "data/svy21/inland_water_2010_3414.geojson",
+      "bytes": 157080,
+      "hash": "sha256:de0954364e266e47cba57a60133e9922ec688e166c403590e1c20a64eec2b447",
+      "title": "Inland water drawn on the land, 2010 (EPSG:3414)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2010; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "inland-water-2011-svy21",
+      "path": "data/svy21/inland_water_2011_3414.geojson",
+      "bytes": 162810,
+      "hash": "sha256:a99d10d83459961a54221c9c174f0927564342184e6935a9c811eaa63992e904",
+      "title": "Inland water drawn on the land, 2011 (EPSG:3414)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2011; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "inland-water-2012-svy21",
+      "path": "data/svy21/inland_water_2012_3414.geojson",
+      "bytes": 153962,
+      "hash": "sha256:f8255cd72b8bcb3239d4567c3fae21878956316e8aa17271d404aa978572fa79",
+      "title": "Inland water drawn on the land, 2012 (EPSG:3414)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2012; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "inland-water-2013-svy21",
+      "path": "data/svy21/inland_water_2013_3414.geojson",
+      "bytes": 146232,
+      "hash": "sha256:c2300e6955a3466c57796935cb6e4a6284fc015cb83a842afad1173303f8e011",
+      "title": "Inland water drawn on the land, 2013 (EPSG:3414)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2013; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "inland-water-2014-svy21",
+      "path": "data/svy21/inland_water_2014_3414.geojson",
+      "bytes": 143095,
+      "hash": "sha256:43e3ff6914c29495d804c79fd0f007eb6aff540b3b6c3773d88d409ec3dab5f3",
+      "title": "Inland water drawn on the land, 2014 (EPSG:3414)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2014; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "inland-water-2015-svy21",
+      "path": "data/svy21/inland_water_2015_3414.geojson",
+      "bytes": 151809,
+      "hash": "sha256:767ec703fe8fce5b425b7d0ec6263bc856b939f6998b825d53de8e433f83aaf3",
+      "title": "Inland water drawn on the land, 2015 (EPSG:3414)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2015; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "inland-water-2016-svy21",
+      "path": "data/svy21/inland_water_2016_3414.geojson",
+      "bytes": 152375,
+      "hash": "sha256:5af627814bfbc0d466196fa879cbe9c78faf0ba993ad29a7e8a3eca194cecd8f",
+      "title": "Inland water drawn on the land, 2016 (EPSG:3414)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2016; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "inland-water-2017-svy21",
+      "path": "data/svy21/inland_water_2017_3414.geojson",
+      "bytes": 159577,
+      "hash": "sha256:4a31f37eed9974d851225e8dec9982f32c02cebf8d72e0f960cb28f47e34d70a",
+      "title": "Inland water drawn on the land, 2017 (EPSG:3414)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2017; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "inland-water-2018-svy21",
+      "path": "data/svy21/inland_water_2018_3414.geojson",
+      "bytes": 167045,
+      "hash": "sha256:fddfad70498e64d8564507d47f7af93845b938cc864edadd461ca3c6a56be6af",
+      "title": "Inland water drawn on the land, 2018 (EPSG:3414)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2018; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "inland-water-2019-svy21",
+      "path": "data/svy21/inland_water_2019_3414.geojson",
+      "bytes": 162953,
+      "hash": "sha256:4c5f4e1314c452697eadc285b30ab353c888f916cfdbb2f2b7498ee9862d26ac",
+      "title": "Inland water drawn on the land, 2019 (EPSG:3414)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2019; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "inland-water-2020-svy21",
+      "path": "data/svy21/inland_water_2020_3414.geojson",
+      "bytes": 169025,
+      "hash": "sha256:75763c0cdc70bb4c2c85b9e74bd7935601cb72c295a6697d94f8f5663c186604",
+      "title": "Inland water drawn on the land, 2020 (EPSG:3414)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2020; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "inland-water-2021-svy21",
+      "path": "data/svy21/inland_water_2021_3414.geojson",
+      "bytes": 180124,
+      "hash": "sha256:7b81fb1e2fbc6ce8306424a254878e7ec6ebd7ed3c04981157d668fc046d9be8",
+      "title": "Inland water drawn on the land, 2021 (EPSG:3414)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2021; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "inland-water-2022-svy21",
+      "path": "data/svy21/inland_water_2022_3414.geojson",
+      "bytes": 172875,
+      "hash": "sha256:c3c1a1d569272ccfbabe95271525d760409f17132ef7bda6a8d3baac978a95f1",
+      "title": "Inland water drawn on the land, 2022 (EPSG:3414)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2022; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "inland-water-2023-svy21",
+      "path": "data/svy21/inland_water_2023_3414.geojson",
+      "bytes": 160336,
+      "hash": "sha256:45dbff708930a6e4400b0cc6114fd786b3b6b099c365204d598ee6846af616b4",
+      "title": "Inland water drawn on the land, 2023 (EPSG:3414)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2023; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "inland-water-2024-svy21",
+      "path": "data/svy21/inland_water_2024_3414.geojson",
+      "bytes": 153160,
+      "hash": "sha256:eb479e1f4ccdc79cb2973e421f89ef747471bcbbf9c7c63051165b314ef56040",
+      "title": "Inland water drawn on the land, 2024 (EPSG:3414)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2024; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "inland-water-2025-svy21",
+      "path": "data/svy21/inland_water_2025_3414.geojson",
+      "bytes": 167485,
+      "hash": "sha256:8b3beea658e0788fead5d420a10c86fa001e3a370b5af13a710c2c12e3387855",
+      "title": "Inland water drawn on the land, 2025 (EPSG:3414)",
+      "description": "Reservoirs, estuarine reservoirs, lagoons, polder pond, landfill cells and wide rivers (>= 1 ha) to paint over land_2025; already counted in its area. Properties: year (int), kind (str).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "reclamation-patches-svy21",
+      "path": "data/svy21/reclamation_patches_3414.geojson",
+      "bytes": 415612,
+      "hash": "sha256:7cbf0543b4ee7105271f86507d872584af7293fc7510c291a0c1424ea7ad9c07",
+      "title": "Reclamation patches with first year as land (EPSG:3414)",
+      "description": "gain: land that appears and stays land through 2025; loss: land in 2003 that is water by 2025. Patches under 0.3 ha dropped. Properties: change ('gain' or 'loss'), first_year (int), last_water_year (gain only; float because of nulls), last_land_year (loss only), area_ha (float), in_sla_2026 (share of the patch inside the SLA 2026 coastline, 0-1).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "unregistered-fill-svy21",
+      "path": "data/svy21/unregistered_fill_3414.geojson",
+      "bytes": 297051,
+      "hash": "sha256:2e148cd672d62fa23b89c7111908ef79032edb80c5f5105d8b1aab53af084a68",
+      "title": "Physical land outside the SLA 2026 coastline, per year (EPSG:3414)",
+      "description": "Fill not yet surveyed/registered or under construction (mostly Tekong south and Tuas port). One feature per year. Properties: year (int), kind (str), area_km2 (float, raster pixel area).",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:3414"
+    },
+    {
+      "name": "areas",
+      "path": "data/areas.csv",
+      "bytes": 2776,
+      "hash": "sha256:22b9fed75e38dd1acc0874c1f1c6ec2d0928e499a7c61d76f330b8aa56da735b",
+      "title": "Yearly land area vs SLA official figures",
+      "description": "Area of each land_YYYY polygon compared with SLA's 'as at December' land area, with the difference split into unregistered fill, enclosed water drawn as land, and registration lag (the remainder).",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": "year",
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Reference year (state at about 31 December)"
+          },
+          {
+            "name": "area_km2",
+            "type": "number",
+            "description": "Area of land_YYYY, measured in SVY21 (km2)"
+          },
+          {
+            "name": "sla_km2",
+            "type": "number",
+            "description": "SLA total land area as at December (km2)"
+          },
+          {
+            "name": "diff_km2",
+            "type": "number",
+            "description": "area_km2 - sla_km2 (km2)"
+          },
+          {
+            "name": "diff_pct",
+            "type": "number",
+            "description": "diff_km2 / sla_km2 (%)"
+          },
+          {
+            "name": "of_which_unregistered_fill_outside_sla2026_km2",
+            "type": "number",
+            "description": "Part of the difference that lies outside the SLA 2026 coastline (km2)"
+          },
+          {
+            "name": "of_which_filled_enclosed_water_km2",
+            "type": "number",
+            "description": "Part of the difference due to enclosed water bodies drawn as land (km2)"
+          },
+          {
+            "name": "of_which_registration_lag_km2",
+            "type": "number",
+            "description": "Remainder: land inside today's SLA coastline that SLA registered later (km2)"
+          },
+          {
+            "name": "inland_water_drawn_on_land_km2",
+            "type": "number",
+            "description": "Area of inland_water_YYYY (already included in area_km2) (km2)"
+          },
+          {
+            "name": "notes",
+            "type": "string",
+            "description": "Main new (and lost) land areas since the previous year, by region"
+          }
+        ]
+      }
+    },
+    {
+      "name": "sla-land-area-timeseries",
+      "path": "data/reference/sla_land_area_timeseries.csv",
+      "bytes": 13940,
+      "hash": "sha256:d9a28cdab1f6930914a2c87669ca53c90bf8aa324562efbb18d010cd65babfbf",
+      "title": "Official Singapore land-area series (validation reference)",
+      "description": "SLA / SingStat land area as at December (1960-2025) and as at June (2003-2026), from data.gov.sg.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "licenses": [
+        {
+          "name": "SODL-1.0",
+          "path": "https://data.gov.sg/open-data-licence",
+          "title": "Singapore Open Data Licence version 1.0"
+        }
+      ],
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "land_area_km2",
+            "type": "number",
+            "description": "Land area (km2)"
+          },
+          {
+            "name": "series",
+            "type": "string",
+            "description": "SLA_as_at_December or SingStat_as_at_June_M890621"
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "data.gov.sg dataset page(s)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "sla-coastal-outlines-2026",
+      "path": "data/raw/sla/sla_national_map_coastal_outlines.geojson",
+      "bytes": 848724,
+      "hash": "sha256:b2c271123f59e48fe3fa5b0d1d7dd3b9bad94c088df19d9a5745f58c7fedd51b",
+      "title": "SLA National Map Polygon, Coastal_Outlines layer (input)",
+      "description": "Unmodified features of the Layers/Coastal_Outlines layer of SLA's National Map Polygon (data.gov.sg d_29f066d67df3eae91df8a42f443863c8), updated 20 Oct 2026, accessed 2 Dec 2026.",
+      "format": "geojson",
+      "mediatype": "application/geo+json",
+      "encoding": "utf-8",
+      "crs": "EPSG:4326",
+      "licenses": [
+        {
+          "name": "SODL-1.0",
+          "path": "https://data.gov.sg/open-data-licence",
+          "title": "Singapore Open Data Licence version 1.0"
+        }
+      ]
+    }
+  ]
+}
